@@ -1,4 +1,3 @@
-// App.js
 import React from "react";
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
 import "./App.css";
@@ -7,7 +6,7 @@ function App() {
   return (
     <Router>
       <div className="navbar">
-        <h2>🍽️ DelishBites</h2>
+        <h2>🍽️ Taqi-Bites</h2>
         <nav>
           <ul>
             <li><Link to="/">Home</Link></li>
@@ -24,7 +23,7 @@ function App() {
       </Routes>
 
       <footer className="footer">
-        <p>© 2025 DelishBites. All rights reserved.</p>
+        <p>© 2025 Taqi-hBites. All rights reserved.</p>
       </footer>
     </Router>
   );
@@ -34,7 +33,7 @@ function Home() {
   return (
     <div className="page">
       <section className="hero animate">
-        <h1>Welcome to DelishBites</h1>
+        <h1 className="taqi-heading">Welcome to Taqi-Bites</h1>
         <p>Where taste meets tradition</p>
         <button className="btn">Order Now</button>
       </section>
@@ -57,8 +56,8 @@ function Home() {
 
       <section className="testimonial animate">
         <h2>What Our Customers Say</h2>
-        <blockquote>“Amazing food and ambiance!” – Sarah</blockquote>
-        <blockquote>“Highly recommended for families.” – Ahmed</blockquote>
+        <blockquote>“Amazing food and ambiance!” – Taqi</blockquote>
+        <blockquote>“Highly recommended for families.” – Taqi</blockquote>
       </section>
     </div>
   );
@@ -107,13 +106,13 @@ function Contact() {
     <div className="page">
       <section className="contact-section animate">
         <h2>Contact Us</h2>
-        <p>📞 +92 300 1234567</p>
-        <p>📧 hello@delishbites.com</p>
+        <p>📞 +92 315-1102637</p>
+        <p>📧 ghulamtaqi777@gmail.com</p>
       </section>
 
       <section className="location-section animate">
         <h2>Visit Us</h2>
-        <p>Gulshan-e-Iqbal, Karachi</p>
+        <p>Gulshan-e-Hadeed, Karachi</p>
       </section>
 
       <section className="form-section animate">

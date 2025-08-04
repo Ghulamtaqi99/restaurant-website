@@ -52,6 +52,10 @@ section {
   margin-bottom: 60px;
   text-align: center;
 }
+.taqi-heading {
+  color: firebrick;
+  /* font-size: 70px; */
+ }
 
 .hero {
   background: url('https://blogs.culinarydepotinc.com/wp-content/uploads/2025/07/Fast-Food-Restaurant-Equipment-List.png') no-repeat center/cover;
